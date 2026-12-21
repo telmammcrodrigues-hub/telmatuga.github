@@ -1,0 +1,81 @@
+
+/* GENERAL PAGE STYLE */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #faf6ff;
+    color: #51445f;
+    line-height: 1.6;
+}
+
+/* HEADER */
+
+header {
+    background-color: #d9c5f2;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 5px;
+}
+
+header p {
+    margin-top: 0;
+}
+
+/* NAVIGATION */
+
+nav {
+    background-color: #bda3df;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+    font-weight: bold;
+}
+
+/* MAIN CONTENT */
+
+main {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 15px;
+    box-shadow: 0 3px 10px #e8ddf2;
+}
+
+h2 {
+    color: #9674bd;
+}
+
+/* BUTTON */
+
+button {
+    background-color: #bda3df;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 20px;
+    font-size: 16px;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #d9c5f2;
+    text-align: center;
+    padding: 20px;
+}
